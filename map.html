@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============ SEO ============ -->
+  <title>Research Map — Charan Bhattarai | Study Locations Across Nepal</title>
+  <meta name="description" content="Interactive map of Charan Bhattarai's research locations in Nepal: Kathmandu Valley air quality, Phoksundo Lake, Chameliya River otter survey, Bajhang landslide mapping, Melamchi, Mechinagar, Ilam, Bhojpur and more.">
+  <link rel="canonical" href="https://www.charanbhattarai.com.np/map.html"><!-- BEFORE LAUNCH: replace with your final URL -->
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research map — Charan Bhattarai">
+  <meta property="og:description" content="Interactive Leaflet map of environmental research locations across Nepal and beyond.">
+  <meta property="og:url" content="https://www.charanbhattarai.com.np/map.html">
+  <meta property="og:image" content="assets/images/backgrounds/og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#F6F3EC">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cb-portfolio-theme");
+        var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Leaflet (free, open-source mapping) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="js/map.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">CB</span>
+        <span class="brand-text">
+          <span class="brand-name">Charan Bhattarai</span>
+          <span class="brand-role">Environmental Research &amp; Sustainability</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="fieldwork.html">Fieldwork</a></li>
+          <li><a href="map.html" aria-current="page">Map</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <a class="btn btn-dark btn-sm cv-link" href="assets/documents/Charan_Bhattarai_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== PAGE HEAD ===== -->
+    <section class="page-head" aria-labelledby="map-title">
+      <div class="container">
+        <p class="eyebrow reveal">Research locations</p>
+        <h1 id="map-title" class="h-display" style="font-size: clamp(2.6rem, 5.5vw, 4.6rem);">Ten districts, <span class="text-accent serif-italic">one map</span>.</h1>
+        <p class="lead" style="margin-top: .8rem;">Toggle research themes in the map legend, click a marker for the study description and project link. Marker positions are district/city-level approximations — exact sampling coordinates are deliberately not published.</p>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== MAP ===== -->
+    <section class="section" aria-labelledby="map-section-title">
+      <div class="container-wide">
+        <h2 id="map-section-title" class="sr-only">Interactive research map of Nepal</h2>
+
+        <div class="map-wrap reveal">
+          <div id="research-map" tabindex="0" aria-label="Interactive map of research locations in Nepal. Use the layer control to toggle research themes."></div>
+          <div class="map-legend" aria-hidden="false">
+            <strong style="font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3);">Legend:</strong>
+            <span class="lg-item"><span class="lg-dot" style="background:#171916;"></span> Home base</span>
+            <span class="lg-item"><span class="lg-dot" style="background:#E45B43;"></span> Air quality</span>
+            <span class="lg-item"><span class="lg-dot" style="background:#2E86AB;"></span> Water &amp; hydrochemistry</span>
+            <span class="lg-item"><span class="lg-dot" style="background:#2F6B3C;"></span> Biodiversity</span>
+            <span class="lg-item"><span class="lg-dot" style="background:#B08419;"></span> Hazards &amp; geospatial</span>
+            <span class="lg-item"><span class="lg-dot" style="background:#7C5CBF;"></span> Climate &amp; society</span>
+            <span class="lg-item"><span class="lg-dot" style="background:#C2571B;"></span> Monitoring</span>
+            <span class="lg-item"><span class="lg-dot" style="background:#4E7F9E;"></span> Community science</span>
+            <span class="lg-item"><span class="lg-dot" style="background:#686D64;"></span> International</span>
+          </div>
+        </div>
+
+        <p class="map-note">🗺️ Map data © OpenStreetMap contributors (free, no API key). Scroll-zoom is disabled by default so the page scrolls normally — click the map first to zoom with the wheel, or use the +/- controls.</p>
+
+        <noscript>
+          <div class="note-box" style="margin-top: 1rem;">
+            JavaScript is disabled, so the interactive map cannot load. Research locations: Kirtipur &amp; Kathmandu Valley (air quality, NO₂, emission inventory); Bagmati Province (household indoor air); Phoksundo Lake, Dolpa; lowland Ramsar wetlands (Terai); Chameliya River, Darchula (otter survey); Bajhang &amp; Bajura (landslides); Melamchi &amp; Helambu, Sindhupalchok; Mechinagar, Jhapa; Irautar Community Forest, Ilam; Bhojpur (hydropower monitoring); Rasuwa (community campaigns); Kanpur, India; Tokyo &amp; Hakuba, Japan.
+          </div>
+        </noscript>
+
+        <!-- Location list (also useful for SEO) -->
+        <div class="grid-2" style="margin-top: 3rem;">
+          <div class="card reveal" style="padding: 1.6rem 1.7rem;">
+            <h3 class="h-card">Nepal — research locations</h3>
+            <ul class="skill-list" style="margin-top: .8rem;">
+              <li><strong>Kathmandu Valley &amp; Kirtipur</strong> — TROPOMI NO₂ study, PM₂.₅ network, emission inventory, CDES (Tribhuvan University)</li>
+              <li><strong>Bagmati Province</strong> — household indoor air quality across three geological settings</li>
+              <li><strong>Phoksundo Lake, Dolpa</strong> — high-altitude hydrochemistry (≈3,611 m)</li>
+              <li><strong>Lowland Terai</strong> — Ramsar wetland hydrochemistry (exact sites to be confirmed)</li>
+              <li><strong>Chameliya River, Darchula</strong> — 20-day otter occupancy survey</li>
+              <li><strong>Bajhang &amp; Bajura</strong> — landslide mapping &amp; hazard inventory</li>
+              <li><strong>Melamchi &amp; Helambu, Sindhupalchok</strong> — flood loss &amp; damage household surveys</li>
+              <li><strong>Mechinagar, Jhapa</strong> — climate perception study &amp; teaching years</li>
+              <li><strong>Irautar Community Forest, Ilam</strong> — invasive alien plant survey</li>
+              <li><strong>Bhojpur</strong> — hydropower transmission-line monitoring</li>
+              <li><strong>Rasuwa</strong> — community science campaigns</li>
+            </ul>
+          </div>
+          <div class="card reveal reveal-d1" style="padding: 1.6rem 1.7rem;">
+            <h3 class="h-card">International</h3>
+            <ul class="skill-list" style="margin-top: .8rem;">
+              <li><strong>Kanpur, India</strong> — air-quality management surveys (AirShed internship, Apr–Jun 2026)</li>
+              <li><strong>Tokyo &amp; Hakuba, Japan</strong> — JENESYS SAARC delegate: disaster resilience &amp; sustainability (2025)</li>
+            </ul>
+            <p class="card-text" style="margin-top: 1rem;">Want to add a new study location? Copy an entry in <code>js/map.js → LOCATIONS</code> — the exact steps are in <strong>docs/Content-Update-Guide.md → "Add a new study location"</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" style="color: var(--on-dark);">
+            <span class="brand-mark" aria-hidden="true">CB</span>
+            <span class="brand-text">
+              <span class="brand-name">Charan Bhattarai</span>
+              <span class="brand-role" style="display:block;color:var(--on-dark-2);">Environmental Research &amp; Sustainability</span>
+            </span>
+          </a>
+          <p>Connecting environmental evidence with practical solutions — air quality, water, biodiversity and geospatial science across Nepal.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="fieldwork.html">Fieldwork gallery</a></li>
+            <li><a href="map.html">Research map</a></li>
+            <li><a href="skills.html">Skills</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/charan-bhattarai-a035a0223" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://scholar.google.com/citations?hl=en&amp;user=voRs6eAAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="https://orcid.org/0009-0000-1401-4698" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a href="https://github.com/chara1243" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://chayapa-portfolio--charanbhattarai.replit.app/" target="_blank" rel="noopener">Portfolio (alt.)</a></li>
+            <li><a href="assets/documents/Charan_Bhattarai_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><span>Kirtipur, Kathmandu 44600, Nepal</span></li>
+            <li><a href="mailto:cbhattarai54@gmail.com">cbhattarai54@gmail.com</a></li>
+            <li><a href="mailto:charan.795505@cdes.tu.edu.np">charan.795505@cdes.tu.edu.np</a></li>
+            <li><a href="tel:+9779815911974">+977‑9815911974</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-current-year>2026</span> Charan Bhattarai · Environmental Research &amp; Sustainability</span>
+        <span>Built with plain HTML, CSS &amp; JavaScript · Hosted on GitHub Pages · <a href="sitemap.xml">Sitemap</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" type="button" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Replace the URL below with your final site URL before launch
+Sitemap: https://www.charanbhattarai.com.np/sitemap.xml

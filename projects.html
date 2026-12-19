@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============ SEO ============ -->
+  <title>Projects — Charan Bhattarai | Environmental Fieldwork &amp; Research Portfolio</title>
+  <meta name="description" content="Research and field projects of Charan Bhattarai in Nepal: household air pollution in Bagmati Province, TROPOMI NO₂ over Kathmandu, Phoksundo Lake hydrochemistry, Chameliya River otter survey, landslide mapping and hydropower monitoring.">
+  <link rel="canonical" href="https://www.charanbhattarai.com.np/projects.html"><!-- BEFORE LAUNCH: replace with your final URL -->
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects — Charan Bhattarai">
+  <meta property="og:description" content="Environmental research and fieldwork projects across ten districts of Nepal.">
+  <meta property="og:url" content="https://www.charanbhattarai.com.np/projects.html">
+  <meta property="og:image" content="assets/images/backgrounds/og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png" sizes="32x32">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#F6F3EC">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cb-portfolio-theme");
+        var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">CB</span>
+        <span class="brand-text">
+          <span class="brand-name">Charan Bhattarai</span>
+          <span class="brand-role">Environmental Research &amp; Sustainability</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="fieldwork.html">Fieldwork</a></li>
+          <li><a href="map.html">Map</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <a class="btn btn-dark btn-sm cv-link" href="assets/documents/Charan_Bhattarai_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== PAGE HEAD ===== -->
+    <section class="page-head" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="eyebrow reveal">Projects</p>
+        <h1 id="projects-title" class="h-display" style="font-size: clamp(2.6rem, 5.5vw, 4.6rem);">Twelve field-based studies across <span class="text-accent serif-italic">ten districts</span>.</h1>
+        <p class="lead" style="margin-top: .8rem;">Every project below is drawn from my documented CV — no invented work. Flagship studies are described in full; the rest appear as compact records. Status badges distinguish published, completed and in-preparation work.</p>
+
+        <div class="chip-row reveal" data-project-filters style="margin-top: 1.6rem;" role="group" aria-label="Filter projects by status">
+          <button class="chip" type="button" data-status="all" aria-pressed="true">All projects</button>
+          <button class="chip" type="button" data-status="published" aria-pressed="false">Published</button>
+          <button class="chip" type="button" data-status="completed" aria-pressed="false">Completed</button>
+          <button class="chip" type="button" data-status="in-preparation" aria-pressed="false">In preparation</button>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== FLAGSHIP 1: NO2 ===== -->
+    <section class="section" id="no2-kathmandu" data-status="published" aria-labelledby="p1">
+      <div class="container split">
+        <div class="reveal">
+          <span class="badge badge-published">Published · First author</span>
+          <h2 id="p1" class="h-section" style="font-size: clamp(1.8rem, 2.8vw, 2.6rem); margin-top: 1rem;">Tropospheric NO₂ over Kathmandu Valley — a TROPOMI satellite record</h2>
+          <div class="detail-grid">
+            <div><h4>Location</h4><p>Kathmandu Valley, Nepal</p></div>
+            <div><h4>Period</h4><p>2025 (independent research); published 2026</p></div>
+            <div><h4>Background</h4><p>Kathmandu Valley's air quality is monitored by sparse ground stations, leaving gaps in the spatial and temporal picture of nitrogen dioxide pollution across the urban basin.</p></div>
+            <div><h4>My role</h4><p>Independent researcher — full pipeline from data processing to publication.</p></div>
+            <div><h4>Objectives</h4><ul class="project-objectives"><li>Quantify spatiotemporal patterns and trends of tropospheric NO₂ across the Valley.</li><li>Demonstrate the value of Sentinel-5P TROPOMI data for urban air quality assessment in Nepal.</li></ul></div>
+            <div><h4>Methods &amp; tools</h4><p>Multi-year TROPOMI (Sentinel-5P) imagery processing, time-series analysis, spatial analysis in R and QGIS/ArcGIS.</p></div>
+            <div style="grid-column: 1 / -1;"><h4>Outcomes</h4><p>Published as first author: <em>Bhattarai, C. (2026). Spatiotemporal analysis of tropospheric NO₂ in Kathmandu Valley using TROPOMI satellite data. Journal of Environment Sciences, 12, 11–30.</em></p></div>
+          </div>
+          <div class="pub-foot" style="margin-top: 1.2rem;">
+            <a class="link-arrow" href="https://doi.org/10.3126/jesv12i1.96872" target="_blank" rel="noopener">Read the paper (DOI) <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a class="link-arrow" href="research.html#air-quality">Research theme → Air quality</a>
+          </div>
+        </div>
+        <figure class="reveal reveal-d1" style="margin:0;">
+          <img src="assets/images/projects/project-no2-kathmandu.svg" alt="Placeholder illustration for the Kathmandu Valley TROPOMI NO2 project — replace with a satellite data figure" loading="lazy" width="900" height="560" style="border-radius: var(--radius); border: 1px solid var(--line);">
+          <figcaption class="meta-line" style="margin-top: .7rem;">🖼️ Placeholder — add a NO₂ map or satellite figure</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== FLAGSHIP 2: PHOKSUNDO ===== -->
+    <section class="section" id="phoksundo-lake" data-status="published" aria-labelledby="p2">
+      <div class="container split">
+        <figure class="reveal reveal-d1" style="margin:0;">
+          <img src="assets/images/projects/project-phoksundo-lake.svg" alt="Placeholder illustration for the Phoksundo Lake water quality project — replace with a field photo" loading="lazy" width="900" height="560" style="border-radius: var(--radius); border: 1px solid var(--line);">
+          <figcaption class="meta-line" style="margin-top: .7rem;">🖼️ Placeholder — add a lake sampling photo</figcaption>
+        </figure>
+        <div class="reveal">
+          <span class="badge badge-published">Published · Co-author</span>
+          <h2 id="p2" class="h-section" style="font-size: clamp(1.8rem, 2.8vw, 2.6rem); margin-top: 1rem;">Hydrochemistry and water quality of Phoksundo Lake, Dolpa (3,611 m)</h2>
+          <div class="detail-grid">
+            <div><h4>Location</h4><p>Phoksundo Lake, Dolpa — Higher Himalaya, Nepal (Ramsar site)</p></div>
+            <div><h4>Period</h4><p>Sep 2024</p></div>
+            <div><h4>Background</h4><p>Phoksundo is Nepal's deepest and one of its highest lakes, yet chemical characterization of this High Himalayan Ramsar site has been scarce.</p></div>
+            <div><h4>My role</h4><p>Hydrochemistry researcher — high-altitude field sampling, laboratory analysis, statistical interpretation.</p></div>
+            <div><h4>Objectives</h4><ul class="project-objectives"><li>Characterize the hydrochemistry and water quality of the lake.</li><li>Position the findings within High Himalaya limnology and Ramsar management.</li></ul></div>
+            <div><h4>Methods &amp; tools</h4><p>Field sampling at 3,611 m, water-quality probes, hydrochemical laboratory analysis, statistical interpretation.</p></div>
+            <div style="grid-column: 1 / -1;"><h4>Outcomes</h4><p>Co-authored peer-reviewed publication: <em>Hydrochemistry and water quality of Phoksundo Lake (Dolpa): Insights from the Higher Himalaya Ramsar site of Nepal. Journal of Institute of Science and Technology, 30(1), 2025.</em></p></div>
+          </div>
+          <div class="pub-foot" style="margin-top: 1.2rem;">
+            <a class="link-arrow" href="https://doi.org/10.3126/jist.v30i1.74294" target="_blank" rel="noopener">Read the paper (DOI) <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a class="link-arrow" href="research.html#water-quality">Research theme → Water quality</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== FLAGSHIP 3: SMOKE-FREE HOMES ===== -->
+    <section class="section" id="smoke-free-homes" data-status="completed" aria-labelledby="p3">
+      <div class="container split">
+        <div class="reveal">
+          <span class="badge badge-complete">M.Sc. thesis research · Completed</span>
+          <h2 id="p3" class="h-section" style="font-size: clamp(1.8rem, 2.8vw, 2.6rem); margin-top: 1rem;">Smoke-Free Homes Nepal — indoor air quality across three geological settings</h2>
+          <div class="detail-grid">
+            <div><h4>Location</h4><p>Rural households across Bagmati Province, Nepal (three geological settings)</p></div>
+            <div><h4>Period</h4><p>Jun 2024 – Oct 2025 (Research Assistant, CDES, Tribhuvan University); M.Sc. thesis 2023–2025</p></div>
+            <div><h4>Background</h4><p>Household cooking practices remain a dominant source of indoor air pollution in rural Nepal, but exposure gradients across different geological settings are rarely measured directly.</p></div>
+            <div><h4>My role</h4><p>Research Assistant and M.Sc. researcher — sensor deployment, fieldwork coordination, laboratory analysis, statistics.</p></div>
+            <div><h4>Objectives</h4><ul class="project-objectives"><li>Measure indoor particulate pollution across households in three geological settings.</li><li>Link cooking practices and household characteristics to indoor air quality.</li></ul></div>
+            <div><h4>Methods &amp; tools</h4><p>Low-cost IoT particulate sensors, mid-volume air samplers, NOₓ/SOₓ laboratory analysis, statistical evaluation of spatiotemporal patterns.</p></div>
+            <div style="grid-column: 1 / -1;"><h4>Outcomes</h4><p>Thesis completed: <em>Impact of Household Cooking Practices on Indoor Air Quality in Bagmati Province, Nepal</em> (M.Sc., 2025). Detailed findings can be added here from the thesis once finalised — this section is intentionally free of invented results.</p></div>
+          </div>
+          <div class="pub-foot" style="margin-top: 1.2rem;">
+            <a class="link-arrow" href="research.html#air-quality">Research theme → Air quality</a>
+            <a class="link-arrow" href="map.html#research-map">View on map</a>
+          </div>
+        </div>
+        <figure class="reveal reveal-d1" style="margin:0;">
+          <img src="assets/images/projects/project-smoke-free-homes.svg" alt="Placeholder illustration for the Smoke-Free Homes indoor air project — replace with a household monitoring photo" loading="lazy" width="900" height="560" style="border-radius: var(--radius); border: 1px solid var(--line);">
+          <figcaption class="meta-line" style="margin-top: .7rem;">🖼️ Placeholder — add a household sensor photo</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== FLAGSHIP 4: OTTER ===== -->
+    <section class="section" id="otter-chameliya" data-status="in-preparation" aria-labelledby="p4">
+      <div class="container split">
+        <figure class="reveal reveal-d1" style="margin:0;">
+          <img src="assets/images/projects/project-otter-chameliya.svg" alt="Placeholder illustration for the Chameliya River otter survey — replace with a camera trap photo" loading="lazy" width="900" height="560" style="border-radius: var(--radius); border: 1px solid var(--line);">
+          <figcaption class="meta-line" style="margin-top: .7rem;">🖼️ Placeholder — add a camera-trap or river photo</figcaption>
+        </figure>
+        <div class="reveal">
+          <span class="badge badge-prep">Report delivered · Article in preparation</span>
+          <h2 id="p4" class="h-section" style="font-size: clamp(1.8rem, 2.8vw, 2.6rem); margin-top: 1rem;">Chameliya River otter occupancy survey — 20 days on foot</h2>
+          <div class="detail-grid">
+            <div><h4>Location</h4><p>Chameliya River Basin, Darchula — Far-Western Nepal</p></div>
+            <div><h4>Period</h4><p>Nov 2025 (20 consecutive field days)</p></div>
+            <div><h4>Background</h4><p>Otters (<em>Lutra</em> spp.) are flagship predators of Himalayan river systems whose occupancy status in the Far-West had not been systematically updated.</p></div>
+            <div><h4>My role</h4><p>Otter occupancy surveyor — survey design execution, camera trapping, field-sign recording, community outreach, technical reporting.</p></div>
+            <div><h4>Objectives</h4><ul class="project-objectives"><li>Update otter occupancy status along the river (downstream to upstream).</li><li>Document spraint marking sites and habitat use along the corridor.</li><li>Build local stewardship for riverine wildlife conservation.</li></ul></div>
+            <div><h4>Methods &amp; tools</h4><p>20-day on-foot transect survey, camera traps, systematic field-sign and spraint surveys, school- and community-based awareness programmes.</p></div>
+            <div style="grid-column: 1 / -1;"><h4>Outcomes</h4><p>Findings synthesised into a technical report delivered to CRDC Darchula; a scientific article is currently under preparation (see <a href="publications.html#in-preparation">Publications → In preparation</a>). Field observations are not listed here until the article is published.</p></div>
+          </div>
+          <div class="pub-foot" style="margin-top: 1.2rem;">
+            <a class="link-arrow" href="research.html#biodiversity">Research theme → Biodiversity</a>
+            <a class="link-arrow" href="map.html#research-map">View on map</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <!-- ===== COMPACT PROJECT RECORDS ===== -->
+    <section class="section" aria-labelledby="more-projects">
+      <div class="container">
+        <p class="eyebrow reveal">More project records</p>
+        <h2 id="more-projects" class="h-section" style="font-size: clamp(1.7rem, 2.6vw, 2.4rem);">Additional research &amp; fieldwork</h2>
+
+        <div class="grid-2" style="margin-top: 2.4rem;">
+
+          <article class="card project-card reveal" id="ramsar-wetlands" data-status="published">
+            <div class="card-body">
+              <span class="badge badge-published">Published · Co-author</span>
+              <h3 class="card-title">Lowland Ramsar wetlands — hydrochemistry &amp; SDG nexus</h3>
+              <p class="meta-line">📍 Lowland Terai, Nepal (sites to be confirmed) · 🗓️ Published 2025</p>
+              <p class="card-text"><strong>Role:</strong> co-author on water-quality evaluation. <strong>Methods:</strong> hydrochemistry analysis linked to Sustainable Development Goals indicators. <strong>Outcome:</strong> publication in <em>Physics and Chemistry of the Earth</em>. Exact wetland sites are not named in the CV and will be added once confirmed.</p>
+              <div class="card-foot"><a class="link-arrow" href="https://doi.org/10.1016/j.pce.2025.104097" target="_blank" rel="noopener">DOI ↗</a><a class="link-arrow" href="research.html#water-quality">Theme → Water</a></div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-d1" id="landslide-bajhang" data-status="completed">
+            <div class="card-body">
+              <span class="badge badge-complete">Completed</span>
+              <h3 class="card-title">Landslide mapping — Bajhang &amp; Bajura districts</h3>
+              <p class="meta-line">📍 Far-Western Nepal · 🗓️ 2024</p>
+              <p class="card-text"><strong>Role:</strong> researcher. <strong>Methods:</strong> field landslide mapping across two districts. <strong>Outcome:</strong> contributions to hazard inventory development and spatial documentation of slope failures.</p>
+              <div class="card-foot"><a class="link-arrow" href="research.html#geospatial">Theme → Geospatial</a><a class="link-arrow" href="map.html#research-map">Map ↗</a></div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" id="emission-inventory" data-status="completed">
+            <div class="card-body">
+              <span class="badge badge-complete">Completed</span>
+              <h3 class="card-title">World Bank emission inventory project — city-level assessment</h3>
+              <p class="meta-line">📍 Kathmandu, Nepal · 🗓️ Jan 2024</p>
+              <p class="card-text"><strong>Role:</strong> data collector (Tribhuvan University). <strong>Methods:</strong> spatially structured field data collection. <strong>Outcome:</strong> city-level emission inventory assessment supported with ground data.</p>
+              <div class="card-foot"><a class="link-arrow" href="research.html#air-quality">Theme → Air quality</a></div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-d1" id="pm25-network" data-status="completed">
+            <div class="card-body">
+              <span class="badge badge-complete">Completed</span>
+              <h3 class="card-title">Building Capacity to Improve Air Quality in South Asia — PM₂.₅ network</h3>
+              <p class="meta-line">📍 Kathmandu Valley, Nepal · 🗓️ Jan 2024</p>
+              <p class="card-text"><strong>Role:</strong> field assistant. <strong>Methods:</strong> installation and maintenance of a PM₂.₅ sensor network; quality assurance on real-time environmental data streams.</p>
+              <div class="card-foot"><a class="link-arrow" href="research.html#air-quality">Theme → Air quality</a></div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" id="melamchi" data-status="completed">
+            <div class="card-body">
+              <span class="badge badge-complete">Completed</span>
+              <h3 class="card-title">Melamchi flood 2021 — loss &amp; damage assessment</h3>
+              <p class="meta-line">📍 Melamchi &amp; Helambu, Sindhupalchok · 🗓️ Feb–May 2023</p>
+              <p class="card-text"><strong>Role:</strong> research assistant / field enumerator (Tribhuvan University; CRR Labs). <strong>Methods:</strong> KoboCollect household questionnaires in post-disaster communities. <strong>Outcome:</strong> contributions to technical report writing on post-disaster loss and damage.</p>
+              <div class="card-foot"><a class="link-arrow" href="research.html#climate">Theme → Climate</a></div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-d1" id="hydropower-bhojpur" data-status="completed">
+            <div class="card-body">
+              <span class="badge badge-complete">Completed</span>
+              <h3 class="card-title">Shyam Khola Hydropower Transmission Line — environmental monitoring</h3>
+              <p class="meta-line">📍 Bhojpur, Nepal · 🗓️ Jan 2026</p>
+              <p class="card-text"><strong>Role:</strong> Environmental Monitoring Officer (BES). <strong>Methods:</strong> baseline environmental monitoring, site inspections, compliance documentation along the transmission-line corridor.</p>
+              <div class="card-foot"><a class="link-arrow" href="research.html#governance">Theme → Governance</a></div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" id="airshed-kanpur" data-status="completed">
+            <div class="card-body">
+              <span class="badge badge-complete">Completed</span>
+              <h3 class="card-title">Air-quality management surveys — AirShed Planning Professionals</h3>
+              <p class="meta-line">📍 Kanpur, India / Nepal · 🗓️ Apr–Jun 2026</p>
+              <p class="card-text"><strong>Role:</strong> Survey Engineer (internship). <strong>Methods:</strong> survey fieldwork, data collection, technical reporting for air-quality management projects; stakeholder coordination.</p>
+              <div class="card-foot"><a class="link-arrow" href="research.html#air-quality">Theme → Air quality</a></div>
+            </div>
+          </article>
+
+          <article class="card project-card reveal reveal-d1" id="iaps-ilam" data-status="completed">
+            <div class="card-body">
+              <span class="badge badge-complete">B.Sc. thesis research · Completed</span>
+              <h3 class="card-title">Invasive alien plant species — Irautar Community Forest, Ilam</h3>
+              <p class="meta-line">📍 Ilam, Nepal · 🗓️ Mar 2018 (B.Sc. thesis 2016–2020)</p>
+              <p class="card-text"><strong>Role:</strong> vegetation surveyor. <strong>Methods:</strong> field vegetation surveys, species identification, community-forest composition analysis. <strong>Outcome:</strong> B.Sc. thesis on the composition of invasive alien plant species.</p>
+              <div class="card-foot"><a class="link-arrow" href="research.html#biodiversity">Theme → Biodiversity</a></div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="note-box reveal" style="margin-top: 2.4rem; max-width: 860px;">
+          🧭 Climate-perception research in Mechinagar (published 2025) and community science campaigns in Rasuwa and Darchula appear under <a href="research.html#climate">Research theme 04</a> and <a href="about.html#community">community engagement</a>. Teaching (2021–2023) and the JENESYS Japan exchange (2025) are professional experience — see <a href="about.html#exp-title">About → Experience</a>.
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider container">
+
+    <section class="section-tight">
+      <div class="container-wide">
+        <div class="cta-band reveal">
+          <div class="cta-inner">
+            <h2>Interested in these results — or in building the next study together?</h2>
+            <p>Thesis chapters, reports and in-preparation manuscripts are available for discussion on request.</p>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="contact.html">Contact me</a>
+              <a class="btn btn-light" href="publications.html">Publications</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" style="color: var(--on-dark);">
+            <span class="brand-mark" aria-hidden="true">CB</span>
+            <span class="brand-text">
+              <span class="brand-name">Charan Bhattarai</span>
+              <span class="brand-role" style="display:block;color:var(--on-dark-2);">Environmental Research &amp; Sustainability</span>
+            </span>
+          </a>
+          <p>Connecting environmental evidence with practical solutions — air quality, water, biodiversity and geospatial science across Nepal.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="fieldwork.html">Fieldwork gallery</a></li>
+            <li><a href="map.html">Research map</a></li>
+            <li><a href="skills.html">Skills</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/charan-bhattarai-a035a0223" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://scholar.google.com/citations?hl=en&amp;user=voRs6eAAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+            <li><a href="https://orcid.org/0009-0000-1401-4698" target="_blank" rel="noopener">ORCID</a></li>
+            <li><a href="https://github.com/chara1243" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://chayapa-portfolio--charanbhattarai.replit.app/" target="_blank" rel="noopener">Portfolio (alt.)</a></li>
+            <li><a href="assets/documents/Charan_Bhattarai_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><span>Kirtipur, Kathmandu 44600, Nepal</span></li>
+            <li><a href="mailto:cbhattarai54@gmail.com">cbhattarai54@gmail.com</a></li>
+            <li><a href="mailto:charan.795505@cdes.tu.edu.np">charan.795505@cdes.tu.edu.np</a></li>
+            <li><a href="tel:+9779815911974">+977‑9815911974</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-current-year>2026</span> Charan Bhattarai · Environmental Research &amp; Sustainability</span>
+        <span>Built with plain HTML, CSS &amp; JavaScript · Hosted on GitHub Pages · <a href="sitemap.xml">Sitemap</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" type="button" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
