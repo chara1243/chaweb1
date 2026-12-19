@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+<rect width="800" height="600" fill="#DCE5D8"/>
+<polyline fill="none" stroke="#b9c7b2" stroke-opacity="0.55" stroke-width="2" points="0,68.3 40,71.1 80,75.0 120,79.7 160,84.5 200,88.8 240,92.3 280,94.4 320,95.0 360,93.9 400,91.2 440,87.4 480,82.8 520,78.0 560,73.5 600,70.0 640,67.7 680,67.0 720,68.0 760,70.5 800,74.2"/>
+<polyline fill="none" stroke="#b9c7b2" stroke-opacity="0.55" stroke-width="2" points="0,152.8 40,157.6 80,162.2 120,166.1 160,168.8 200,170.0 240,169.5 280,167.4 320,164.0 360,159.7 400,154.9 440,150.2 480,146.2 520,143.4 560,142.1 600,142.4 640,144.3 680,147.6 720,151.9 760,156.7 800,161.4"/>
+<polyline fill="none" stroke="#b9c7b2" stroke-opacity="0.55" stroke-width="2" points="0,239.7 40,242.9 80,244.7 120,244.9 160,243.4 200,240.5 240,236.5 280,231.8 320,227.0 360,222.7 400,219.4 440,217.4 480,217.1 520,218.4 560,221.2 600,225.1 640,229.8 680,234.6 720,239.0 760,242.4 800,244.5"/>
+<polyline fill="none" stroke="#b9c7b2" stroke-opacity="0.55" stroke-width="2" points="0,320.0 40,319.2 80,316.8 120,313.2 160,308.7 200,303.9 240,299.3 280,295.5 320,293.0 360,292.0 400,292.7 440,294.9 480,298.5 520,302.9 560,307.7 600,312.3 640,316.2 680,318.8 720,320.0 760,319.5 800,317.4"/>
+<polyline fill="none" stroke="#b9c7b2" stroke-opacity="0.55" stroke-width="2" points="0,389.7 40,385.5 80,380.8 120,376.0 160,371.9 200,368.8 240,367.2 280,367.2 320,368.8 360,371.9 400,376.1 440,380.8 480,385.5 520,389.8 560,392.9 600,394.7 640,394.9 680,393.4 720,390.4 760,386.3 800,381.6"/>
+<polyline fill="none" stroke="#b9c7b2" stroke-opacity="0.55" stroke-width="2" points="0,452.9 40,448.4 80,444.9 120,442.7 160,442.0 200,443.0 240,445.6 280,449.3 320,453.9 360,458.7 400,463.2 440,466.8 480,469.2 520,470.0 560,469.1 600,466.7 640,463.1 680,458.5 720,453.7 760,449.2 800,445.4"/>
+<polyline fill="none" stroke="#b9c7b2" stroke-opacity="0.55" stroke-width="2" points="0,518.4 40,517.1 80,517.4 120,519.4 160,522.7 200,527.0 240,531.8 280,536.5 320,540.5 360,543.4 400,544.9 440,544.7 480,542.9 520,539.6 560,535.4 600,530.6 640,525.9 680,521.8 720,518.8 760,517.2 800,517.2"/><circle cx="656.0" cy="120.0" r="26" fill="none" stroke="#8FA389" stroke-width="2.5"/><circle cx="656.0" cy="120.0" r="52" fill="none" stroke="#8FA389" stroke-width="2.5"/><circle cx="656.0" cy="120.0" r="82" fill="none" stroke="#8FA389" stroke-width="2.5"/><circle cx="656.0" cy="120.0" r="116" fill="none" stroke="#8FA389" stroke-width="2.5"/><circle cx="96" cy="108" r="18" fill="#E45B43"/>
+<g font-family="'DM Sans','Segoe UI',Arial,sans-serif" text-anchor="middle">
+  <rect x="140.0" y="234.0" width="520" height="92" rx="14" fill="#202720" fill-opacity="0.78"/>
+  <text x="400.0" y="270.0" font-size="23" fill="#FFFDF8" font-weight="700">HOUSEHOLD AIR MONITORING</text>
+  <text x="400.0" y="304.0" font-size="13" fill="#DCE5D8">IMAGE PLACEHOLDER — replace with your photo</text>
+</g>
+</svg>
