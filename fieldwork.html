@@ -95,94 +95,247 @@
 
     <hr class="divider container">
 
-    <!-- ===== GALLERY ===== -->
-    <section class="section" aria-labelledby="gallery-title">
-      <div class="container-wide">
-        <h2 id="gallery-title" class="sr-only">Fieldwork gallery</h2>
+   
+<!-- ===== GALLERY ===== -->
+<section class="section" aria-labelledby="gallery-title">
+  <div class="container-wide">
+    <h2 id="gallery-title" class="sr-only">Fieldwork gallery</h2>
 
-        <!-- HOW TO ADD A REAL PHOTO (quick version):
-             1. Rename your photo descriptively, e.g. fieldwork-water-sampling-phoksundo-2024.jpg
-             2. Compress it to ≤ 300 KB (tool: squoosh.app) and copy it into assets/images/fieldwork/
-             3. In the matching <figure> below, change the <img src="..."> to your new file name
-             4. Update alt text, and the data-location / data-date / data-activity / data-title attributes
-             5. Delete the <span class="gi-placeholder-tag"> line
-             Full walkthrough: docs/GitHub-Deployment-Guide.md section D. -->
+    <div class="gallery-grid" data-gallery>
 
-        <div class="gallery-grid" data-gallery>
+      <!-- 1. Household air quality monitoring -->
+      <button class="gallery-item reveal" type="button"
+        data-category="air"
+        data-title="Household air quality monitoring"
+        data-description="Deploying low-cost IoT particulate sensors and mid-volume air samplers in rural households spanning three geological settings."
+        data-location="Bagmati Province, Nepal"
+        data-date="Jun 2024 – Oct 2025"
+        data-activity="Household air pollution monitoring (Smoke-Free Homes Nepal)">
 
-          <button class="gallery-item reveal" type="button" data-category="air" data-title="Household air quality monitoring" data-description="Deploying low-cost IoT particulate sensors and mid-volume air samplers in rural households spanning three geological settings." data-location="Bagmati Province, Nepal" data-date="Jun 2024 – Oct 2025" data-activity="Household air pollution monitoring (Smoke-Free Homes Nepal)">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-household-air-monitoring.svg" alt="Placeholder illustration representing household air quality monitoring — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Household air quality monitoring</h3><p>📍 Bagmati Province · 🗓️ Jun 2024 – Oct 2025 · Sensor deployment in rural households</p></span>
-          </button>
+        <img src="assets/images/fieldwork/fieldwork-household-air-monitoring.jpeg"
+          alt="Household air quality monitoring and sensor deployment"
+          loading="lazy" width="800" height="600">
 
-          <button class="gallery-item reveal" type="button" data-category="air" data-title="PM₂.₅ sensor network QA" data-description="Installing and maintaining a PM2.5 sensor network and quality-assuring real-time environmental data streams in Kathmandu Valley." data-location="Kathmandu Valley, Nepal" data-date="Jan 2024" data-activity="Air quality sensor installation &amp; QA">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-household-air-monitoring.svg" alt="Placeholder illustration representing PM2.5 sensor network work — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>PM₂.₅ sensor network &amp; QA</h3><p>📍 Kathmandu Valley · 🗓️ Jan 2024 · Sensor installation and data QA</p></span>
-          </button>
+        <span class="gi-caption">
+          <h3>Household air quality monitoring</h3>
+          <p>📍 Bagmati Province · 🗓️ Jun 2024 – Oct 2025 · Sensor deployment in rural households</p>
+        </span>
+      </button>
 
-          <button class="gallery-item reveal" type="button" data-category="water" data-title="High-altitude lake sampling" data-description="Hydrochemistry field sampling at Phoksundo Lake, Nepal's High Himalaya Ramsar site, at about 3,611 m." data-location="Phoksundo Lake, Dolpa, Nepal" data-date="Sep 2024" data-activity="High-altitude lake research">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-high-altitude-lake.svg" alt="Placeholder illustration representing high-altitude lake sampling at Phoksundo — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>High-altitude lake sampling</h3><p>📍 Phoksundo Lake, Dolpa · 🗓️ Sep 2024 · Sampling at ≈3,611 m</p></span>
-          </button>
+      <!-- 2. PM2.5 sensor network -->
+      <button class="gallery-item reveal" type="button"
+        data-category="air"
+        data-title="PM₂.₅ sensor network QA"
+        data-description="Installing and maintaining a PM2.5 sensor network and quality-assuring real-time environmental data streams in Kathmandu Valley."
+        data-location="Kathmandu Valley, Nepal"
+        data-date="Jan 2024"
+        data-activity="Air quality sensor installation &amp; QA">
 
-          <button class="gallery-item reveal" type="button" data-category="water" data-title="Water quality sampling" data-description="Field water sampling with water-quality probes for hydrochemical laboratory analysis." data-location="Nepal (site to be photographed)" data-date="2024–2025" data-activity="Water quality sampling">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-water-sampling.svg" alt="Placeholder illustration representing water quality sampling — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Water quality sampling</h3><p>📍 Site to be confirmed · 🗓️ 2024–2025 · Hydrochemistry fieldwork</p></span>
-          </button>
+        <img src="assets/images/fieldwork/fieldwork-household-air-monitoring.jpeg"
+          alt="Particulate matter sensor installation and monitoring"
+          loading="lazy" width="800" height="600">
 
-          <button class="gallery-item reveal" type="button" data-category="wildlife" data-title="Otter survey &amp; camera trapping" data-description="Systematic recording of otter field signs and spraint marking sites with camera traps along the Chameliya River." data-location="Chameliya River Basin, Darchula, Nepal" data-date="Nov 2025" data-activity="Riverine wildlife survey (20 days on foot)">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-otter-camera-trap.svg" alt="Placeholder illustration representing otter survey camera trapping — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Otter survey &amp; camera trapping</h3><p>📍 Chameliya River, Darchula · 🗓️ Nov 2025 · 20-day riverine survey</p></span>
-          </button>
+        <span class="gi-caption">
+          <h3>PM₂.₅ sensor network &amp; QA</h3>
+          <p>📍 Kathmandu Valley · 🗓️ Jan 2024 · Sensor installation and data QA</p>
+        </span>
+      </button>
 
-          <button class="gallery-item reveal" type="button" data-category="wildlife" data-title="Vegetation plot survey" data-description="Ecological plot surveys, species identification and community-forest composition analysis." data-location="Irautar Community Forest, Ilam, Nepal" data-date="Mar 2018" data-activity="Vegetation &amp; invasive plant survey">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-vegetation-plot.svg" alt="Placeholder illustration representing vegetation plot surveys — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Vegetation plot survey</h3><p>📍 Irautar Community Forest, Ilam · 🗓️ Mar 2018 · Species classification</p></span>
-          </button>
+      <!-- 3. High-altitude lake sampling -->
+      <button class="gallery-item reveal" type="button"
+        data-category="water"
+        data-title="High-altitude lake sampling"
+        data-description="Hydrochemistry field sampling at Phoksundo Lake, Nepal's High Himalaya Ramsar site, at about 3,611 m."
+        data-location="Phoksundo Lake, Dolpa, Nepal"
+        data-date="Sep 2024"
+        data-activity="High-altitude lake research">
 
-          <button class="gallery-item reveal" type="button" data-category="geo" data-title="Landslide mapping" data-description="Field mapping of landslides contributing to hazard inventory development across two Far-Western districts." data-location="Bajhang &amp; Bajura districts, Nepal" data-date="2024" data-activity="Landslide / hazard mapping">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-landslide-mapping.svg" alt="Placeholder illustration representing landslide field mapping — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Landslide mapping</h3><p>📍 Bajhang &amp; Bajura · 🗓️ 2024 · Hazard inventory fieldwork</p></span>
-          </button>
+        <img src="assets/images/fieldwork/fieldwork-high-altitude-lake.jpg"
+          alt="High-altitude lake research and sampling at Phoksundo Lake"
+          loading="lazy" width="800" height="600">
 
-          <button class="gallery-item reveal" type="button" data-category="geo" data-title="GIS field verification" data-description="Field verification of spatial data layers, GPS referencing and digital surveying with KoboCollect." data-location="Nepal (multiple districts)" data-date="2018 – present" data-activity="GIS &amp; environmental field verification">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-gis-verification.svg" alt="Placeholder illustration representing GIS field verification — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>GIS field verification</h3><p>📍 Multiple districts · 🗓️ 2018 – present · Spatial ground-truthing</p></span>
-          </button>
+        <span class="gi-caption">
+          <h3>High-altitude lake sampling</h3>
+          <p>📍 Phoksundo Lake, Dolpa · 🗓️ Sep 2024 · Sampling at ≈3,611 m</p>
+        </span>
+      </button>
 
-          <button class="gallery-item reveal" type="button" data-category="lab" data-title="Laboratory chemical analysis" data-description="NOx/SOx analysis and PM2.5 filter-based gravimetric and chemical analysis of environmental samples." data-location="Central Department of Environmental Science, Tribhuvan University" data-date="2024–2025" data-activity="Laboratory analysis">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-lab-analysis.svg" alt="Placeholder illustration representing laboratory analysis of air and water samples — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Laboratory analysis</h3><p>📍 CDES, Tribhuvan University · 🗓️ 2024–2025 · NOₓ/SOₓ &amp; gravimetry</p></span>
-          </button>
+      <!-- 4. Water quality sampling -->
+      <button class="gallery-item reveal" type="button"
+        data-category="water"
+        data-title="Water quality sampling"
+        data-description="Field water sampling with water-quality probes for hydrochemical laboratory analysis."
+        data-location="Nepal (site to be photographed)"
+        data-date="2024–2025"
+        data-activity="Water quality sampling">
 
-          <button class="gallery-item reveal" type="button" data-category="lab" data-title="Soil &amp; biochar analysis" data-description="Carbon determination in plants, biochar and soils, plus NPK analysis of soil, water and biochar samples." data-location="Laboratory, Nepal" data-date="Date to be photographed" data-activity="Soil &amp; biochar laboratory analysis">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-biochar-soil-lab.svg" alt="Placeholder illustration representing soil and biochar laboratory analysis — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Soil &amp; biochar analysis</h3><p>📍 Laboratory · 🗓️ Date TBC · Carbon &amp; NPK determination</p></span>
-          </button>
+        <img src="assets/images/fieldwork/fieldwork-water-sampling.jpeg"
+          alt="Environmental water quality sampling"
+          loading="lazy" width="800" height="600">
 
-          <button class="gallery-item reveal" type="button" data-category="community" data-title="Community science awareness" data-description="School- and community-level interventions on household air pollution, climate change and riverine wildlife conservation." data-location="Rasuwa &amp; Darchula districts, Nepal" data-date="2024–2025" data-activity="Community science education">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-community-awareness.svg" alt="Placeholder illustration representing community science awareness campaigns — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Community science awareness</h3><p>📍 Rasuwa &amp; Darchula · 🗓️ 2024–2025 · School programmes</p></span>
-          </button>
+        <span class="gi-caption">
+          <h3>Water quality sampling</h3>
+          <p>📍 Site to be confirmed · 🗓️ 2024–2025 · Hydrochemistry fieldwork</p>
+        </span>
+      </button>
 
-          <button class="gallery-item reveal" type="button" data-category="community" data-title="Research collaboration in the field" data-description="Working alongside project partners, enumerators and community members during environmental data collection." data-location="Nepal &amp; Kanpur, India" data-date="2023–2026" data-activity="Research meetings &amp; collaboration">
-            <span class="gi-placeholder-tag">Placeholder</span>
-            <img src="assets/images/fieldwork/fieldwork-team-collaboration.svg" alt="Placeholder illustration representing research collaboration and meetings — real photograph to be added" loading="lazy" width="800" height="600">
-            <span class="gi-caption"><h3>Research collaboration</h3><p>📍 Nepal &amp; Kanpur, India · 🗓️ 2023–2026 · Team fieldwork</p></span>
-          </button>
+      <!-- 5. Otter survey -->
+      <button class="gallery-item reveal" type="button"
+        data-category="wildlife"
+        data-title="Otter survey &amp; camera trapping"
+        data-description="Systematic recording of otter field signs and spraint marking sites with camera traps along the Chameliya River."
+        data-location="Chameliya River Basin, Darchula, Nepal"
+        data-date="Nov 2025"
+        data-activity="Riverine wildlife survey (20 days on foot)">
 
-        </div>
+        <img src="assets/images/fieldwork/fieldwork-otter-camera-trap.jpg"
+          alt="Otter survey and camera trap monitoring"
+          loading="lazy" width="800" height="600">
+
+        <span class="gi-caption">
+          <h3>Otter survey &amp; camera trapping</h3>
+          <p>📍 Chameliya River, Darchula · 🗓️ Nov 2025 · 20-day riverine survey</p>
+        </span>
+      </button>
+
+      <!-- 6. Vegetation plot survey -->
+      <button class="gallery-item reveal" type="button"
+        data-category="wildlife"
+        data-title="Vegetation plot survey"
+        data-description="Ecological plot surveys, species identification and community-forest composition analysis."
+        data-location="Irautar Community Forest, Ilam, Nepal"
+        data-date="Mar 2018"
+        data-activity="Vegetation &amp; invasive plant survey">
+
+        <img src="assets/images/fieldwork/fieldwork-vegetation-plot.jpeg"
+          alt="Vegetation plot survey and ecological assessment"
+          loading="lazy" width="800" height="600">
+
+        <span class="gi-caption">
+          <h3>Vegetation plot survey</h3>
+          <p>📍 Irautar Community Forest, Ilam · 🗓️ Mar 2018 · Species classification</p>
+        </span>
+      </button>
+
+      <!-- 7. Landslide mapping -->
+      <button class="gallery-item reveal" type="button"
+        data-category="geo"
+        data-title="Landslide mapping"
+        data-description="Field mapping of landslides contributing to hazard inventory development across two Far-Western districts."
+        data-location="Bajhang &amp; Bajura districts, Nepal"
+        data-date="2024"
+        data-activity="Landslide / hazard mapping">
+
+        <img src="assets/images/fieldwork/fieldwork-landslide-mapping.jpg"
+          alt="Landslide field mapping and hazard inventory development"
+          loading="lazy" width="800" height="600">
+
+        <span class="gi-caption">
+          <h3>Landslide mapping</h3>
+          <p>📍 Bajhang &amp; Bajura · 🗓️ 2024 · Hazard inventory fieldwork</p>
+        </span>
+      </button>
+
+      <!-- 8. GIS field verification -->
+      <button class="gallery-item reveal" type="button"
+        data-category="geo"
+        data-title="GIS field verification"
+        data-description="Field verification of spatial data layers, GPS referencing and digital surveying with KoboCollect."
+        data-location="Nepal (multiple districts)"
+        data-date="2018 – present"
+        data-activity="GIS &amp; environmental field verification">
+
+        <img src="assets/images/fieldwork/fieldwork-gis-verification.JPG"
+          alt="GIS field verification and GPS-based spatial surveying"
+          loading="lazy" width="800" height="600">
+
+        <span class="gi-caption">
+          <h3>GIS field verification</h3>
+          <p>📍 Multiple districts · 🗓️ 2018 – present · Spatial ground-truthing</p>
+        </span>
+      </button>
+
+      <!-- 9. Laboratory chemical analysis -->
+      <button class="gallery-item reveal" type="button"
+        data-category="lab"
+        data-title="Laboratory chemical analysis"
+        data-description="NOx/SOx analysis and PM2.5 filter-based gravimetric and chemical analysis of environmental samples."
+        data-location="Central Department of Environmental Science, Tribhuvan University"
+        data-date="2024–2025"
+        data-activity="Laboratory analysis">
+
+        <img src="assets/images/fieldwork/fieldwork-lab-analysis.jpeg"
+          alt="Laboratory analysis of air and water samples"
+          loading="lazy" width="800" height="600">
+
+        <span class="gi-caption">
+          <h3>Laboratory analysis</h3>
+          <p>📍 CDES, Tribhuvan University · 🗓️ 2024–2025 · NOₓ/SOₓ &amp; gravimetry</p>
+        </span>
+      </button>
+
+      <!-- 10. Soil and biochar analysis -->
+      <button class="gallery-item reveal" type="button"
+        data-category="lab"
+        data-title="Soil &amp; biochar analysis"
+        data-description="Carbon determination in plants, biochar and soils, plus NPK analysis of soil, water and biochar samples."
+        data-location="Laboratory, Nepal"
+        data-date="Date to be photographed"
+        data-activity="Soil &amp; biochar laboratory analysis">
+
+        <img src="assets/images/fieldwork/fieldwork-biochar-soil-lab.jpeg"
+          alt="Soil and biochar laboratory analysis"
+          loading="lazy" width="800" height="600">
+
+        <span class="gi-caption">
+          <h3>Soil &amp; biochar analysis</h3>
+          <p>📍 Laboratory · 🗓️ Date TBC · Carbon &amp; NPK determination</p>
+        </span>
+      </button>
+
+      <!-- 11. Community science awareness -->
+      <button class="gallery-item reveal" type="button"
+        data-category="community"
+        data-title="Community science awareness"
+        data-description="School- and community-level interventions on household air pollution, climate change and riverine wildlife conservation."
+        data-location="Rasuwa &amp; Darchula districts, Nepal"
+        data-date="2024–2025"
+        data-activity="Community science education">
+
+        <img src="assets/images/fieldwork/fieldwork-community-awareness.jpeg"
+          alt="Community science awareness and environmental education"
+          loading="lazy" width="800" height="600">
+
+        <span class="gi-caption">
+          <h3>Community science awareness</h3>
+          <p>📍 Rasuwa &amp; Darchula · 🗓️ 2024–2025 · School programmes</p>
+        </span>
+      </button>
+
+      <!-- 12. Research collaboration -->
+      <button class="gallery-item reveal" type="button"
+        data-category="community"
+        data-title="Research collaboration in the field"
+        data-description="Working alongside project partners, enumerators and community members during environmental data collection."
+        data-location="Nepal &amp; Kanpur, India"
+        data-date="2023–2026"
+        data-activity="Research meetings &amp; collaboration">
+
+        <img src="assets/images/fieldwork/fieldwork-team-collaboration.jpeg"
+          alt="Environmental research team collaboration"
+          loading="lazy" width="800" height="600">
+
+        <span class="gi-caption">
+          <h3>Research collaboration</h3>
+          <p>📍 Nepal &amp; Kanpur, India · 🗓️ 2023–2026 · Team fieldwork</p>
+        </span>
+      </button>
+
+    </div>
+  </div>
+</section>
+<!-- ===== END GALLERY ===== -->
+
 
         <p class="note-box" style="margin-top: 2.4rem;">
           ℹ️ <strong>Every image here is a placeholder</strong> — swap them with your real photographs and delete the grey "Placeholder" tag. The step-by-step walkthrough (renaming, compressing, uploading, writing alt text and captions) is in <strong>docs/GitHub-Deployment-Guide.md → section D</strong>.
