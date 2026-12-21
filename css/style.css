@@ -718,3 +718,97 @@ html[data-theme="dark"] .site-footer { border-top: 1px solid var(--line); }
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   padding: 0.9rem 1.2rem; font-size: 0.93rem; color: var(--text-3);
 }
+
+
+/* =========================================
+   LIVE CARBON CREDIT PRICES WIDGET
+========================================= */
+
+.carbon-prices-section {
+  overflow: hidden;
+}
+
+.carbon-prices-card {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.carbon-prices-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.carbon-prices-header h3 {
+  margin: 0 0 .4rem;
+  font-size: 1.25rem;
+}
+
+.carbon-prices-header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.carbon-live-label {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface-2, #f0f2ed);
+  padding: .45rem .8rem;
+  border-radius: 30px;
+}
+
+.carbon-live-dot {
+  width: 8px;
+  height: 8px;
+  background: #269b65;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+#carbon-prices {
+  width: 100%;
+  min-height: 120px;
+  overflow-x: auto;
+}
+
+.carbon-prices-note {
+  margin: 1.5rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: .8rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.carbon-prices-note a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .carbon-prices-card {
+    padding: 1.1rem;
+  }
+
+  .carbon-prices-header {
+    align-items: flex-start;
+  }
+
+  #carbon-prices {
+    overflow-x: auto;
+  }
+}
